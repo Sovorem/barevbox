@@ -4,19 +4,19 @@
 # BarevBox-ի style-ով branded
 
 echo "============================================"
-echo "============ BAREVBOX WARNING =============="
+echo "============ BAREVBOX AHAZANG =============="
 echo "============================================"
-echo "$WARN_MESSAGE"
+echo "$AHAZANG_TEXT"
 echo "============================================"
-echo "From: $WARN_FROM_NAME"
+echo "From: $AHAZANG_ANUN"
 echo "============================================"
 
-if [ -z "$WARN_MESSAGE" ]; then
-    echo "WARN_MESSAGE-ը set արած չի։ Դուրս ենք գալիս error-ով։"
+if [ -z "$AHAZANG_TEXT" ]; then
+    echo "AHAZANG_TEXT-ը set արած չի։ Դուրս ենք գալիս error-ով։"
     exit 69
 fi
 
-if [ -z "$WARN_FROM_NAME" ]; then
-    echo "WARN_FROM_NAME-ը set արած չի։ Դուրս ենք գալիս error-ով։"
+if [ -z "$AHAZANG_ANUN" ]; then
+    echo "AHAZANG_ANUN-ը set արած չի։ Դուրս ենք գալիս error-ով։"
     exit 69
 fi
